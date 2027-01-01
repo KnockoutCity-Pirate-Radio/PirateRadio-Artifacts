@@ -1,39 +1,39 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "notes": "See the assets to download this version and install.",
-  "pub_date": "2026-10-22T16:25:52.825Z",
+  "pub_date": "2027-01-01T16:47:58.061Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3l5TXBsT21wVUU2c3IzUHVsSkx0VDdtdmZmSlpUTXVwdkxqVkoyTHZyWndXM0czeCtzZjdxbmVpa1hlTytWNnpHSFptNEl5dXc5NURIamtSNm1POUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MDcxCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLmFwcC50YXIuZ3oKZ3h6UURIWWhYa1lvdWtLRFRUK05KMXh0em5FVU9md0NoeXcvSHQzMHVWbmRXRDR0NmJkSWVlVlNLQTY1OXBhZnNpVG1UZTFKcjV3YzdPdUNqbmdXQXc9PQo=",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3hORUs5Y3AwSTRUQ2lqaFhTSVg5eVNRZGdFZjlVanlyalFsMFRkQ2VRUjZIaXVZSjl6YjFycEpST0R1Q2tqaHAvTzRoeFlPRmZ3R290R3ZvTHhZWXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTYyCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjAKNHRZQ3BPRlV0YWFmb0RuRWJFQ1ZNZFBGQldoRE55MGlvVFQ5RU12bGNxUzFueVhOUUlxOCtUdi93MTY5QzBpSWgzQ3B3clkwMlk2RnliNjVhSTkyREE9PQo=",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_aarch64.app.tar.gz"
     },
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3l5TXBsT21wVUU2c3IzUHVsSkx0VDdtdmZmSlpUTXVwdkxqVkoyTHZyWndXM0czeCtzZjdxbmVpa1hlTytWNnpHSFptNEl5dXc5NURIamtSNm1POUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MDcxCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLmFwcC50YXIuZ3oKZ3h6UURIWWhYa1lvdWtLRFRUK05KMXh0em5FVU9md0NoeXcvSHQzMHVWbmRXRDR0NmJkSWVlVlNLQTY1OXBhZnNpVG1UZTFKcjV3YzdPdUNqbmdXQXc9PQo=",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3hORUs5Y3AwSTRUQ2lqaFhTSVg5eVNRZGdFZjlVanlyalFsMFRkQ2VRUjZIaXVZSjl6YjFycEpST0R1Q2tqaHAvTzRoeFlPRmZ3R290R3ZvTHhZWXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIwMTYyCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLmFwcC50YXIuZ3oJdmVyc2lvbjowLjE1LjAKNHRZQ3BPRlV0YWFmb0RuRWJFQ1ZNZFBGQldoRE55MGlvVFQ5RU12bGNxUzFueVhOUUlxOCtUdi93MTY5QzBpSWgzQ3B3clkwMlk2RnliNjVhSTkyREE9PQo=",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_aarch64.app.tar.gz"
     },
     "linux-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzNCOUV4cEtscHNINEdGZG5QclRodUVFMC90dUs2Qy9Ka2dYY0grSjJuNEZVQ1cyZ2xLcGFmZG1zRVFJNGxiU0NLR3plOFp4UlZqUi9LM3hDdkRaUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MzQxCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTQuMF9hbWQ2NC5BcHBJbWFnZQplSzFZUktEaVRaTHIrekFMT3h2czlDTVo5TGdvaU5adFJ1UEc2dE5WQkdsNFB2SmFYcXBTZUdOeDV0L0FxUHNYbzVZenMwRmNVZ0k4RlBnc1ZqTWJDQT09Cg==",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_0.14.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzhoWnlUT0lBVjk1ZkNBY284NjZTdkNaUmN5U2lWc1pTTlJ5STRYV0VqSVEwWEg2VmUySGF4eGJNZkZsVkgwR21rSWtoU1RIbW53UHgyWUxMRnFkRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMjEzCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTUuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTUuMAphM2dUc01LSTdTK3Vyc09wWmlGR1dQaG4wYTI1UXkzU3NYZEJQaVp6eHVxdDZlaUV2bnRTelI5WkJ0OWFoRGcyZnh6TnQvVmpXVUZMVmRicXlCcGdCQT09Cg==",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_amd64.AppImage"
     },
     "linux-x86_64-appimage": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzNCOUV4cEtscHNINEdGZG5QclRodUVFMC90dUs2Qy9Ka2dYY0grSjJuNEZVQ1cyZ2xLcGFmZG1zRVFJNGxiU0NLR3plOFp4UlZqUi9LM3hDdkRaUHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MzQxCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTQuMF9hbWQ2NC5BcHBJbWFnZQplSzFZUktEaVRaTHIrekFMT3h2czlDTVo5TGdvaU5adFJ1UEc2dE5WQkdsNFB2SmFYcXBTZUdOeDV0L0FxUHNYbzVZenMwRmNVZ0k4RlBnc1ZqTWJDQT09Cg==",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_0.14.0_amd64.AppImage"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzhoWnlUT0lBVjk1ZkNBY284NjZTdkNaUmN5U2lWc1pTTlJ5STRYV0VqSVEwWEg2VmUySGF4eGJNZkZsVkgwR21rSWtoU1RIbW53UHgyWUxMRnFkRFFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMjEzCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTUuMF9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjAuMTUuMAphM2dUc01LSTdTK3Vyc09wWmlGR1dQaG4wYTI1UXkzU3NYZEJQaVp6eHVxdDZlaUV2bnRTelI5WkJ0OWFoRGcyZnh6TnQvVmpXVUZMVmRicXlCcGdCQT09Cg==",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_amd64.AppImage"
     },
     "linux-x86_64-deb": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzJMNkkzNm1za0FHaEwwclZpdys2NUcwbzVtK05kM3pKRmVRTHVEZC8xTFZ3eUtGRXltVEtIWG9uNXRIbUs3Q2VwV2c0ckJVdjFzc3dxdWFibmhtc1FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MzE1CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTQuMF9hbWQ2NC5kZWIKM1R2dVhDNS8wOExVUkE1WHNSOVdZalp5NExCNlNoaXY1K2RidE5XR0ZyZlRrUFlua0hKZkgwV1YyeUtRWnFkR2NhV3VzcCtKQVROd1IyNW5nYklWQUE9PQo=",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_0.14.0_amd64.deb"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzdBTTE2RVRQMFFCTFNuVmF2djRiL2M1dmRKK2xUNGFnOGpoQitZQjFPeFdkZVNGczZpVDNWWWlZZTZZMDhDNE1VMnI0RWxBalIyQzRBaVVjak93VWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMTc4CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTUuMF9hbWQ2NC5kZWIJdmVyc2lvbjowLjE1LjAKbmhRUFFicThobTdmWUhkS0JDZVhiRU5hOXNzeGZPMUx6UFVETlhCQ1ZFZE9IbEJqQ2dLcUFST29CUk52Qmlzc1VkdS9nbnRwNDFaQjdiaDNwMTVHQWc9PQo=",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_amd64.deb"
     },
     "linux-x86_64-rpm": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3lqOTFycXA1WGJzQzN3TlovWkRpT0FVSVF0NGlWQmw5ZEgzeGdrYnAvWVZXYzBNT0NCblBQbjIwU253bWRkdXgxK3JPb2ZSbS9CaUhjVmhtSGRTckEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2MzE1CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLTAuMTQuMC0xLng4Nl82NC5ycG0KRHEyMFZJYjVtMVJ5RjVNTGNmSjY4NzJaVmpHL3NhOGh1NGxFR2k0K3VmQ1pqUGF2Z3VDdms0ckpnN2J4QzFvemI5M1Voc2FTekdOc25sQUVaejdZRFE9PQo=",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher-0.14.0-1.x86_64.rpm"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQ3piaXhqNCttY0gvUHQ4YlJONlA2clpTa2R4WXc4SXIvRGpCNDA2L3ZrdjNHOTBpYS9WNm5qdTR2NjJkMU9oQTdMczI2elEvd0NTa0hvS0RsUHBjMGdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIxMTc4CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyLTAuMTUuMC0xLng4Nl82NC5ycG0JdmVyc2lvbjowLjE1LjAKSFRleFhmbklCVzVUeXpQV29OMitwZWZ3aDdjd2hBelBCYlBiWVlrRGoxN3dURnQ3V3I5NFU3aWZ5UHpIa2dhRTlyelZJczNIOEhHSUFqclBuTkhQQVE9PQo=",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher-0.15.0-1.x86_64.rpm"
     },
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzUrUnZ6Y1VlazlWcTBodEtqRzdRTjAzRTRqczJSQXpCLzdpT1ZjZytaMnNjSXF2bXBUelU4eFVKL1FFby9uV0FOT1BaeTlEdWRHSE82dkQyajRhVXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2NzY2CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTQuMF94NjQtc2V0dXAuZXhlCnlQOTNodHRNVUJqYzNDRktlcUdiVm53dXdqbGcrTUJaVDd0Sm92aXJTNDNHZnAwQXN4NkRKclNZUVVaaTVCR081eEtkd3crRCtETlM0cjVmTXF6bURnPT0K",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQytjcmcwck5URzJCY3hIR2V5Rm03VUtxemJnbExyQXVTbDdCMmNCU3BKNjQ5YXVNc0F6MWtqdGZrcFZDMTlGRzY0QW9veVo4LzkwbXhHdjRxdGNKalF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIyMDczCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCnlZR0N6SG1MZ0hHUlBDVmJrRWhzdGwxeURDQkxPU1FsZHIzM0UwV0RoVDlhVyt5dzZxUUxJcFJtV2tKTzliVHJpSmZtcXVVaEJCM085cU02TUwrekRnPT0K",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_x64-setup.exe"
     },
     "windows-x86_64-nsis": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQzUrUnZ6Y1VlazlWcTBodEtqRzdRTjAzRTRqczJSQXpCLzdpT1ZjZytaMnNjSXF2bXBUelU4eFVKL1FFby9uV0FOT1BaeTlEdWRHSE82dkQyajRhVXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNjg2NzY2CWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTQuMF94NjQtc2V0dXAuZXhlCnlQOTNodHRNVUJqYzNDRktlcUdiVm53dXdqbGcrTUJaVDd0Sm92aXJTNDNHZnAwQXN4NkRKclNZUVVaaTVCR081eEtkd3crRCtETlM0cjVmTXF6bURnPT0K",
-      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.14.0/Pirate.Radio.Launcher_0.14.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRaVNaQkFrMUNVQytjcmcwck5URzJCY3hIR2V5Rm03VUtxemJnbExyQXVTbDdCMmNCU3BKNjQ5YXVNc0F6MWtqdGZrcFZDMTlGRzY0QW9veVo4LzkwbXhHdjRxdGNKalF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIyMDczCWZpbGU6UGlyYXRlIFJhZGlvIExhdW5jaGVyXzAuMTUuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xNS4wCnlZR0N6SG1MZ0hHUlBDVmJrRWhzdGwxeURDQkxPU1FsZHIzM0UwV0RoVDlhVyt5dzZxUUxJcFJtV2tKTzliVHJpSmZtcXVVaEJCM085cU02TUwrekRnPT0K",
+      "url": "https://github.com/KnockoutCity-Pirate-Radio/PirateRadio-Artifacts/releases/download/launcher-v0.15.0/Pirate.Radio.Launcher_0.15.0_x64-setup.exe"
     }
   }
 }
